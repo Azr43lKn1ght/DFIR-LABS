@@ -19,6 +19,9 @@ Individuals are strongly advised against executing any executables or binaries p
 > **Warning** <br>
 > The challenges in DFIR LABS are designed to simulate real-world scenarios and may contain potentially harmful softwares like ransomware, trojan, stealers, c2, etc., Always exercise caution and use a secure, isolated environment when working with these challenges.
 
+> **Antivirus false positives** <br>
+> Because DFIR LABS ships real malicious artifacts on purpose (phishing emails, encrypted payloads, C2 traffic captures, webshells), antivirus products — most notably Windows Defender — may flag the downloaded repository archive (e.g. `Trojan:Win32/Ravartar!rfn` on `DFIR-LABS-main.zip`) or individual challenge handouts as dangerous. This is expected: the files are intentionally malicious DFIR training material, not an infection of the repository. Verify the checksums published with each challenge, work only inside an isolated VM as described in [Environment Setup](#environment-setup), and allow or exclude the archive in your antivirus if you trust the download source.
+
 ## Challenges
 
 | **Chall-Name**            | **Difficulty** | **Author(s)**                                       |

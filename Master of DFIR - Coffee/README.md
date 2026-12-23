@@ -28,7 +28,7 @@ You need to help the GeekCmore uncover all the truths."
 
 **Challenge File**:
 
-handout.zip 
+[handout.zip](../Master%20of%20DFIR%20-%20Phishing/handout.zip) (identical to the Master of DFIR - Phishing handout; stored once to keep the repository small)
 
 **MD5 Hash**: 
 
